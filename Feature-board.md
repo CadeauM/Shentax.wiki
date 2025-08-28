@@ -33,6 +33,7 @@ Redeem rewards - Reward Marketplace
 -Option to gift your points to someone as a voucher for any partner in your tier(groceries,shoes etc)
 
 Kuru Mascot(Our chatbot) 
+
 -KuruTsala
 -Tsala means Friend in Setswana 
 - The chatbot pops up and asks if you need help
