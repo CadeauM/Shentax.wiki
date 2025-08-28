@@ -9,7 +9,7 @@ Homepage
 Dashboard 
 - Mukuru Account balance
 - Kurus(Loyalty points) balance
-- Tier status (name and badge)
+- Tier status (name and badge)(lite-Bronze badge ,core- Silver Badge,max - Gold -badge)
 - Leaderboard - top customer(based on the last 30 days)  their username(Unique reward ID) and their points
   end of leaderboard ,prompt to earn more points  
 
