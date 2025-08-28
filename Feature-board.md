@@ -1,6 +1,8 @@
 Welcome to the Shentax wiki!
+
 Main features 
 -Enable the user to send money 
+
 Homepage 
 -Login page and sign in 
 
