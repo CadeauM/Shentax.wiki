@@ -15,7 +15,8 @@ Dashboard
 
 Earn points page 
 - Send money 
--Refer a friend(With your unique code,random generated numbers + letters) ,when your friend uses the code ,it'll popup on your page/phone  (+ 10 kurus-referal)
+-Refer a friend(With your unique code,random generated numbers + letters) 
+-when your friend uses the code ,it'll popup on your page/phone  (+ 10 kurus-referal)
 
 -Complete a Mukuru quiz-google form/quiz platform
  Redeem Rewards - Reward Marketplace 
@@ -25,6 +26,7 @@ Send money(Backend)
 shows your points earned 
 -Planes flyng from SA to another african countries 
 gamify: (popup "+ 100 points" ) ,throws kurus(coins) in the air 
+gamify : coint that moves across the page /map 
 
 Redeem rewards - Reward Marketplace
 -Recent Activities(Transaction history of  their points,earning points + spending points ,e.g Date ,minus 500 points at Spar/Plus 50 points,added points from referal)
