@@ -13,7 +13,8 @@ Dashboard
 
 Earn points page 
 - Send money 
--Refer a friend(With your unique code,random generated numbers + letters) 
+-Refer a friend(With your unique code,random generated numbers + letters) ,when your friend uses the code ,it'll popup on your page/phone  (+ 10 kurus-referal)
+
 -Complete a Mukuru quiz-google form/quiz platform
  Redeem Rewards - Reward Marketplace 
 
@@ -24,14 +25,18 @@ shows your points earned
 gamify: (popup "+ 100 points" ) ,throws kurus(coins) in the air 
 
 Redeem rewards - Reward Marketplace
--Recent Activities(Transaction history of  their points,earning points + spending points ,e.g Date ,minus 500 points at Spar/Plus 50 points)
- Two latest transactions showing which can expand into their history for the month 
+-Recent Activities(Transaction history of  their points,earning points + spending points ,e.g Date ,minus 500 points at Spar/Plus 50 points,added points from referal)
+ -Two latest transactions showing which can expand into their history for the month 
 -Shopping options according to your tier 
 -Option to gift your points to someone as a voucher for any partner in your tier(groceries,shoes etc)
 
 Kuru Mascot(Our chatbot) 
-KuruTsala
-Tsala means Friend in Setswana 
+-KuruTsala
+-Tsala means Friend in Setswana 
+- The chatbot pops up and asks if you need help
+- "Hey ,I am Tsala ,your kuruhelper"
+- click it then it'll take you to its page
+Show the different Mukuru services ,and answers your questions 
 
 
                                                     
